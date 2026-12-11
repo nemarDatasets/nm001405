@@ -1,0 +1,25 @@
+{
+  "TaskName": "unstructuredgait",
+  "TaskDescription": "Binocular mobile gaze tracking during unrestricted out-of-laboratory walking.",
+  "SamplingFrequency": 59.8019,
+  "StartTime": 0.0,
+  "Manufacturer": "Pupil Labs",
+  "ManufacturersModelName": "Pupil Core",
+  "Columns": [
+    "norm_pos_x",
+    "norm_pos_y",
+    "confidence"
+  ],
+  "norm_pos_x": {
+    "Description": "Normalized horizontal gaze position in world camera frame (0-1)",
+    "Units": "n/a"
+  },
+  "norm_pos_y": {
+    "Description": "Normalized vertical gaze position in world camera frame (0-1)",
+    "Units": "n/a"
+  },
+  "confidence": {
+    "Description": "Pupil Labs gaze detection confidence (0-1)",
+    "Units": "n/a"
+  }
+}

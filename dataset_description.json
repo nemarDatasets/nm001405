@@ -1,0 +1,32 @@
+{
+  "Name": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2): full-body kinematics and eye-tracking subset",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Abhishek Sharma",
+    "Vijeth Rai",
+    "Melissa Clavert",
+    "Zhongyi Dai",
+    "Zhenghao Guo",
+    "David Boe",
+    "Eric Rombokas"
+  ],
+  "HowToAcknowledge": "Please cite Sharma, A. et al. (2023), 'A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)', Scientific Data (doi:10.1038/s41597-023-01932-7) and Figshare+ v1 (doi:10.25452/figshare.plus.21761465.v1).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-023-01932-7",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837188/",
+    "https://doi.org/10.25452/figshare.plus.21761465.v1"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25452/figshare.plus.21761465.v1",
+      "URL": "https://doi.org/10.25452/figshare.plus.21761465.v1",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "All activities were approved by the Institutional Review Board at University of Washington (STUDY00004707 “Smart Step”)."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier (sub-xUD003..sub-xUD023)"
+  },
+  "n_motion_runs": {
+    "Description": "Number of converted Xsens MVN 60 Hz full-body motion capture runs"
+  },
+  "n_eyetrack_runs": {
+    "Description": "Number of converted Pupil Labs mobile gaze-tracking runs"
+  },
+  "duration_hours": {
+    "Description": "Total continuous kinematics and gaze recording duration",
+    "Units": "h"
+  }
+}

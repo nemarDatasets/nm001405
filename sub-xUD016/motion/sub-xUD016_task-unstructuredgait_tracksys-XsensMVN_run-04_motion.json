@@ -1,0 +1,16 @@
+{
+  "TaskName": "unstructuredgait",
+  "TaskDescription": "Out-of-laboratory natural human locomotion and obstacle navigation recorded with Xsens MVN full-body IMU suit.",
+  "SamplingFrequency": 60.0,
+  "Manufacturer": "Xsens",
+  "ManufacturersModelName": "MVN Awinda",
+  "RecordingType": "continuous",
+  "RecordingDuration": 262.85,
+  "TrackedPointsCount": 23,
+  "MotionChannelCount": 342,
+  "POSChannelCount": 69,
+  "VELChannelCount": 69,
+  "ACCELChannelCount": 69,
+  "GYROChannelCount": 69,
+  "JNTANGChannelCount": 66
+}

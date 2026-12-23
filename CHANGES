@@ -1,3 +1,7 @@
+1.0.2	2026-12-23
+  - README: added a Source section.
+  - Added the automated signal quality report under derivatives/neuralreport/.
+  - No data files changed.
 1.0.1	2026-12-20
   - README: documented 19 participants, 93 runs / 186 motion+gaze files, per-stream channel counts and sampling rates from the sidecars, the absence of events tables (continuous recordings), and the full directory layout. Corrected the gaze sampling rate, which varies by run (59.3-238.0 Hz), instead of 60 Hz.
   - LICENSE: replaced the abridged text with the official NEMAR CC-BY-4.0 publication licence.

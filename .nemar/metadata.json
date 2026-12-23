@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)",
-  "description": "A BIDS conversion of the full-body kinematics and eye-tracking subset from Part 2 of a non-laboratory gait dataset. It covers 19 college-student participants walking freely and navigating obstacles in public environments, with 93 runs in total. Each run has Xsens MVN Awinda motion capture (segment positions, velocities, accelerations, angular velocities and joint angles) and Pupil Labs binocular gaze recordings. Raw egocentric videos are omitted and remain in the upstream Figshare+ record.",
-  "methods_description": "Full-body kinematics were recorded with Xsens MVN Awinda at 60 Hz (342 channels from 23 tracked points, parsed from MVNX files). Gaze was recorded with a Pupil Labs Pupil Core binocular mobile eye tracker (normalized gaze position and confidence), with sampling rates varying across runs from about 60 to 238 Hz. Participants walked unrestricted and navigated obstacles in public environments.",
+  "description": "A non-laboratory gait dataset of full-body kinematics and egocentric eye tracking from 19 college-student participants walking freely and navigating obstacles in public environments. It contains 93 runs, each with Xsens MVN Awinda motion capture (segment positions, velocities, accelerations, angular velocities and joint angles) and Pupil Labs binocular gaze recordings. This is Part 2 of the upstream Figshare+ record, converted to BIDS without the raw egocentric videos.",
+  "methods_description": "Full-body kinematics were recorded with an Xsens MVN Awinda system at 60 Hz (23 tracked points, 342 channels per run). Gaze was recorded with a Pupil Labs mobile binocular eye tracker (norm_pos_x, norm_pos_y, confidence) at sampling rates of about 60, 145 or 235 Hz depending on the run. Participants performed unrestricted walking and obstacle navigation in public environments.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,16 +28,15 @@
       "term": "eye tracking"
     },
     {
-      "term": "full-body kinematics"
-    },
-    {
       "term": "egocentric vision"
     },
     {
-      "term": "natural walking"
+      "term": "full body kinematics"
     },
     {
-      "term": "Xsens"
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     }
   ],
   "related_identifiers": [
@@ -77,5 +76,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "e83993358724e76a2d61ed69fdf4b3d7d995c01015eee0f24ddd7c67f1242f03"
+  "source_hash": "61a4011a9330178f6cd57bedb306615df8d31d78de2eb9fa8acc87147b3cbd39"
 }

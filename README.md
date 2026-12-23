@@ -1,4 +1,6 @@
-# A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2): full-body kinematics and eye-tracking subset
+# A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)
+
+This deposit is the full-body kinematics and eye-tracking subset of the upstream record.
 
 Upstream dataset: **A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)** — Figshare+ Version `1` (https://doi.org/10.25452/figshare.plus.21761465.v1, `doi:10.25452/figshare.plus.21761465.v1`, Licence: `CC-BY-4.0`).
 Companion publication: Sharma, A., Rai, V., Calvert, M., Dai, Z., Guo, Z., Boe, D., & Rombokas, E. (2023), *Scientific Data* 10:25 (`doi:10.1038/s41597-023-01932-7`, `PMC9837188`).
@@ -46,7 +48,6 @@ No `*_events.tsv` tables are included. The recordings are continuous free-walkin
 ├── CHANGES                           # version history
 ├── LICENSE                           # CC-BY-4.0 licence text
 ├── README.md                         # this file
-├── derivatives/neuralreport/         # automated signal quality report
 ├── dataset_description.json          # BIDS dataset description
 ├── participants.json                 # participants.tsv column descriptions
 ├── participants.tsv                  # one row per participant (19 rows)

@@ -1,5 +1,5 @@
 {
-  "Name": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2): full-body kinematics and eye-tracking subset",
+  "Name": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)",
   "BIDSVersion": "1.10.0",
   "Version": "1.0.2",
   "DatasetType": "raw",

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2): full-body kinematics and eye-tracking subset",
+  "title": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)",
   "description": "A BIDS conversion of the full-body kinematics and eye-tracking subset from Part 2 of a non-laboratory gait dataset. It covers 19 college-student participants walking freely and navigating obstacles in public environments, with 93 runs in total. Each run has Xsens MVN Awinda motion capture (segment positions, velocities, accelerations, angular velocities and joint angles) and Pupil Labs binocular gaze recordings. Raw egocentric videos are omitted and remain in the upstream Figshare+ record.",
   "methods_description": "Full-body kinematics were recorded with Xsens MVN Awinda at 60 Hz (342 channels from 23 tracked points, parsed from MVNX files). Gaze was recorded with a Pupil Labs Pupil Core binocular mobile eye tracker (normalized gaze position and confidence), with sampling rates varying across runs from about 60 to 238 Hz. Participants walked unrestricted and navigated obstacles in public environments.",
   "license": "CC-BY-4.0",

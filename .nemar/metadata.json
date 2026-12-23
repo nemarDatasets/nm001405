@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2): full-body kinematics and eye-tracking subset",
-  "description": "A BIDS conversion of the full-body kinematics and eye-tracking subset from Part 2 of a non-laboratory gait dataset. It covers 19 college-student participants walking freely and navigating obstacles in public environments, across 93 runs and about 18.9 hours of combined recordings. Xsens MVN Awinda motion capture (segment positions, velocities, accelerations, angular velocities and joint angles) is paired with Pupil Labs binocular gaze time series. Raw egocentric videos are not included.",
-  "methods_description": "Full-body kinematics were recorded with an Xsens MVN Awinda system at 60 Hz (342 channels from 23 tracked points, parsed from .mvnx files). Gaze was recorded with a Pupil Labs Pupil Core binocular mobile eye tracker (norm_pos_x, norm_pos_y, confidence) at roughly 60, 145 or 235 Hz depending on the run. Participants performed unrestricted walking and obstacle navigation in public environments.",
+  "description": "This dataset contains full-body kinematics and eye-tracking recordings from 19 college-student participants walking without restriction and navigating obstacles in public, non-laboratory environments. It is a BIDS conversion of Part 2 of a gait dataset, covering 93 runs. Each run has Xsens MVN Awinda motion data (segment positions, velocities, accelerations, angular velocities and joint angles) and Pupil Labs binocular gaze time series. The raw egocentric videos are not included.",
+  "methods_description": "Full-body kinematics were recorded with an Xsens MVN Awinda inertial motion capture system at 60 Hz, giving 342 channels from 23 tracked points. Gaze was recorded with a Pupil Labs Pupil Core binocular mobile eye tracker, with sampling rates of roughly 60, 145 or 235 Hz depending on the run. Participants walked freely and navigated obstacles in public environments. Motion data were parsed from upstream .mvnx files and gaze data from gaze_positions.csv exports.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +32,6 @@
     },
     {
       "term": "full-body kinematics"
-    },
-    {
-      "term": "Xsens"
     },
     {
       "term": "Walking",
@@ -79,5 +76,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "8cf91914bd91427bb55c40f2705367d5520b984f74a8af0a3aed6d649dceba39"
+  "source_hash": "feeb8d88ae73fe7958a9e1456cbf95744caa8975534db7b6ac39f3a520298f3d"
 }

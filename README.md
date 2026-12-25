@@ -8,9 +8,6 @@ Companion publication: Sharma, A., Rai, V., Calvert, M., Dai, Z., Guo, Z., Boe, 
 ## Source
 Upstream record: https://doi.org/10.25452/figshare.plus.21761465.v1 (Figshare+, version 1, CC-BY-4.0).
 
-## Source
-Upstream record: https://doi.org/10.25452/figshare.plus.21761465.v1 (Figshare+, version 1, CC-BY-4.0).
-
 ## Scope of This BIDS Conversion
 - **Participants**: 19 college-student participants (`sub-xUD003`..`sub-xUD023`) from Part 2 (Activity 6: unrestricted walking and obstacle navigation in public environments). Each participant has 3 to 6 runs (1 participant with 3, 5 with 4, 8 with 5, 5 with 6).
 - **Recordings**: 93 runs, each converted to two time-series files: one motion file and one gaze file, for **186 recording files** in total. The per-participant `duration_hours` in `participants.tsv` sums to **18.9209 hours** of kinematics and gaze combined. The motion sidecars alone total 9.5117 hours of `RecordingDuration`.
@@ -51,6 +48,7 @@ No `*_events.tsv` tables are included. The recordings are continuous free-walkin
 ├── dataset_description.json          # BIDS dataset description
 ├── participants.json                 # participants.tsv column descriptions
 ├── participants.tsv                  # one row per participant (19 rows)
+├── derivatives/neuralreport/         # recording summary from sidecars (no signal-level QC)
 └── sub-xUD003/ … sub-xUD023/         # 19 participant folders, no sessions
     ├── beh/
     │   ├── sub-<ID>_task-unstructuredgait_run-<NN>_recording-eyetrack_physio.tsv.gz

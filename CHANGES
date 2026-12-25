@@ -1,3 +1,8 @@
+1.0.3	2026-12-25
+	- README: removed a duplicated Source section.
+	- Added derivatives/neuralreport/, a summary of the recording sidecars (no signal-level QC).
+	- No data files changed.
+
 1.0.2	2026-12-23
   - Name is now the upstream record title verbatim; the README states that this is the kinematics and eye-tracking subset.
   - README: added a Source section.

@@ -1,0 +1,10 @@
+{
+  "Name": "Recording metadata summary",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "sidecar metadata summary script"
+    }
+  ]
+}

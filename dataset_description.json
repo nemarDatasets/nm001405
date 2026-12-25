@@ -1,7 +1,7 @@
 {
   "Name": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -13,7 +13,7 @@
     "David Boe",
     "Eric Rombokas"
   ],
-  "HowToAcknowledge": "Please cite Sharma, A. et al. (2023), 'A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)', Scientific Data (doi:10.1038/s41597-023-01932-7) and Figshare+ v1 (doi:10.25452/figshare.plus.21761465.v1).",
+  "HowToAcknowledge": "Please cite Sharma et al. (2023), “A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision”, Scientific Data 10, 26 (https://doi.org/10.1038/s41597-023-01932-7), and the Part 2 dataset, Figshare+ v1 (https://doi.org/10.25452/figshare.plus.21761465.v1).",
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s41597-023-01932-7",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837188/",

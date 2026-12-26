@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001405-blue)](https://doi.org/10.82901/nemar.nm001405)
+
 # A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)
 
 This BIDS conversion contains raw full-body kinematics and binocular gaze exports from Activity 6, unrestricted walking in public spaces. It covers the 19 participants in Part 2. The other activities and the synchronized video-frame dataset are excluded.

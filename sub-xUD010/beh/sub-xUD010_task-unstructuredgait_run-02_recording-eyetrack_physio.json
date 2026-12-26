@@ -11,11 +11,11 @@
     "confidence"
   ],
   "norm_pos_x": {
-    "Description": "Normalized horizontal gaze position in world camera frame (0-1)",
+    "Description": "Normalized horizontal gaze coordinate relative to the world camera frame. The interval [0, 1] spans the image. Values outside this interval are retained.",
     "Units": "n/a"
   },
   "norm_pos_y": {
-    "Description": "Normalized vertical gaze position in world camera frame (0-1)",
+    "Description": "Normalized vertical gaze coordinate relative to the world camera frame. The interval [0, 1] spans the image. Values outside this interval are retained.",
     "Units": "n/a"
   },
   "confidence": {

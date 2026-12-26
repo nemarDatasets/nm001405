@@ -31,6 +31,12 @@ Motion channel breakdown per run (`*_channels.tsv`):
 
 The paper reports 60 Hz for motion and 30 Hz for egocentric vision and gaze. Its synchronized analysis pairs video frames with selected motion samples. This conversion uses the 60 Hz MVNX data and the separate Pupil gaze coordinate exports. The gaze rows occur at the effective rates listed above. Use each run’s `SamplingFrequency` in `*_physio.json` and avoid assuming frame-by-frame alignment with motion or video.
 
+## Interpreting gaze coordinates
+
+The interval [0, 1] spans the world camera image along each axis. The gaze estimates can fall outside the image. Across all 93 runs, 422,999 of 3,529,222 gaze samples (12.0%) have at least one coordinate below 0 or above 1. The observed coordinates range from −100 to 100. These values are retained without clipping.
+
+Of those out-of-frame samples, 71,326 have a confidence score of at least 0.6. For analyses that require a point inside the image, check both `norm_pos_x` and `norm_pos_y` against [0, 1] in addition to any confidence threshold.
+
 ## No `*_events.tsv` Files
 No `*_events.tsv` tables are included. The recordings are continuous free-walking streams (`RecordingType: "continuous"` in the motion sidecars), and the upstream data has no discrete trials or event markers that were converted. Task structure is therefore given only by the `unstructuredgait` task label and the run index.
 

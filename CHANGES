@@ -1,3 +1,7 @@
+1.0.5	2026-12-26
+	- Corrected the gaze coordinate descriptions in all 93 eye-tracking sidecars.
+	- Documented out-of-frame values and their frequency in the README. No samples changed.
+
 1.0.4	2026-12-25
 	- Linked the recording summary and explained its coverage in the README.
 	- Distinguished motion and gaze sampling rates from video timing and clarified overlapping recording hours.

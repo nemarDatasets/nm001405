@@ -1,3 +1,7 @@
+1.0.6	2026-12-26
+	- Added the NEMAR BIDS validation workflow and listed it in the README.
+	- Clarified participant labels and how concurrent recordings contribute to duration_hours in participants.json.
+
 1.0.5	2026-12-26
 	- Corrected the gaze coordinate descriptions in all 93 eye-tracking sidecars.
 	- Documented out-of-frame values and their frequency in the README. No samples changed.

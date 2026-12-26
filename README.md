@@ -45,6 +45,7 @@ No `*_events.tsv` tables are included. The recordings are continuous free-walkin
 .
 ├── .bidsignore                       # ignores .nemar/
 ├── .gitattributes                    # keeps JSON sidecars, participants.tsv and channel TSVs in regular Git
+├── .github/workflows/                # BIDS validation on GitHub
 ├── .gitignore                        # ignores .nemar/
 ├── .nemar/
 │   └── metadata.json                 # NEMAR publication metadata
@@ -64,7 +65,7 @@ No `*_events.tsv` tables are included. The recordings are continuous free-walkin
         ├── sub-<ID>_task-unstructuredgait_tracksys-XsensMVN_run-<NN>_motion.json
         └── sub-<ID>_task-unstructuredgait_tracksys-XsensMVN_run-<NN>_channels.tsv
 ```
-The `participants.tsv` table gives run counts for each stream. The task label `unstructuredgait` denotes Activity 6. Run numbers index recordings within a participant.
+The `participants.tsv` table gives run counts for each stream. The task label `unstructuredgait` denotes Activity 6 (unrestricted walking in public places). Run numbers index recordings within a participant.
 
 ## Recording summary
 

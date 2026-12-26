@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)",
-  "description": "A BIDS conversion of Part 2 of a non-laboratory gait dataset, containing full-body Xsens MVN Awinda kinematics and Pupil Labs binocular gaze recordings from 19 participants walking unrestricted in public spaces and navigating obstacles. It comprises 93 runs, each with a motion file and a gaze file, covering segment positions, velocities, accelerations, angular velocities and joint angles. Egocentric videos and other activities from the original release are excluded.",
-  "methods_description": "Full-body kinematics were recorded with Xsens MVN Awinda at 60 Hz (342 channels from 23 tracked points, parsed from MVNX files). Gaze was recorded with a Pupil Core binocular mobile eye tracker (normalized x/y position and confidence) at effective rates of roughly 60, 145 or 235 Hz. Participants were college students walking in public environments.",
+  "description": "A BIDS conversion of Part 2 of a non-laboratory gait dataset, containing full-body Xsens MVN Awinda kinematics and Pupil Labs binocular gaze recordings from 19 college-student participants. Data come from unrestricted walking and obstacle navigation in public spaces (Activity 6), totaling 93 runs and 186 time-series files. Raw videos and image frames are omitted and remain in the original Figshare+ deposit.",
+  "methods_description": "Full-body kinematics were recorded at 60 Hz with Xsens MVN Awinda (positions, velocities, accelerations, angular velocities, joint angles from MVNX files, 342 channels per run). Binocular gaze (normalized x/y position and confidence) was recorded with a Pupil Core mobile eye tracker at effective rates of about 60, 145 or 235 Hz. Recordings are continuous free-walking runs without event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,13 @@
       "term": "gait"
     },
     {
-      "term": "full-body kinematics"
-    },
-    {
       "term": "motion capture"
     },
     {
       "term": "eye tracking"
+    },
+    {
+      "term": "full body kinematics"
     },
     {
       "term": "egocentric vision"
@@ -80,5 +80,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "bcd909e0f5a94fbfdd0929a591dbf1f4aabbe4005cb8b015eb2a22948997b9b0"
+  "source_hash": "a22014f1d30297b3ef498589fea1c93939607563cd3a4b02b0a873a00d292e1e"
 }

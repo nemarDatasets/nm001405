@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Non-Laboratory Gait Dataset of Full Body Kinematics and Egocentric Vision (Part 2)",
-  "description": "A BIDS conversion of Part 2 of a non-laboratory gait dataset, containing full-body Xsens MVN Awinda kinematics and Pupil Labs binocular gaze recordings from 19 college-student participants. Data come from unrestricted walking and obstacle navigation in public spaces (Activity 6), totaling 93 runs and 186 time-series files. Raw videos and image frames are omitted and remain in the original Figshare+ deposit.",
-  "methods_description": "Full-body kinematics were recorded at 60 Hz with Xsens MVN Awinda (positions, velocities, accelerations, angular velocities, joint angles from MVNX files, 342 channels per run). Binocular gaze (normalized x/y position and confidence) was recorded with a Pupil Core mobile eye tracker at effective rates of about 60, 145 or 235 Hz. Recordings are continuous free-walking runs without event markers.",
+  "description": "A BIDS conversion of Part 2 of a non-laboratory gait dataset, containing full-body kinematics and binocular egocentric gaze recorded during unrestricted walking and obstacle navigation in public spaces (Activity 6). It covers 19 college-student participants and 93 runs. Each run has Xsens MVN Awinda motion data (positions, velocities, accelerations, angular velocities, joint angles) and Pupil Core gaze time series. Raw videos and image frames are not included.",
+  "methods_description": "Full-body kinematics were recorded with the Xsens MVN Awinda inertial system at 60 Hz (23 tracked points, 342 channels per run). Binocular gaze (normalized x/y position and confidence) was recorded with a Pupil Labs mobile Pupil Core eye tracker at effective rates of about 60, 145 or 235 Hz. Participants walked freely in public environments across 3 to 6 runs each.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,19 +22,19 @@
       "term": "gait"
     },
     {
-      "term": "motion capture"
+      "term": "full-body kinematics"
     },
     {
       "term": "eye tracking"
     },
     {
-      "term": "full body kinematics"
-    },
-    {
       "term": "egocentric vision"
     },
     {
-      "term": "unstructured walking"
+      "term": "Xsens MVN"
+    },
+    {
+      "term": "free walking"
     },
     {
       "term": "Walking",
@@ -78,7 +78,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "a22014f1d30297b3ef498589fea1c93939607563cd3a4b02b0a873a00d292e1e"
+  "source_hash": "b370573471920909d14d6c62a17185bbed0a0ed6c9387a91432be2b2d69d8197"
 }
